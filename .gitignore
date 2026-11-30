@@ -1,5 +1,8 @@
-# 데이터 (11k Hands 이미지 632MB, 학술 목적 이용 조건 → 저장소에 올리지 않음)
-data/
+# 데이터
+# 11k Hands(632MB, 학술 목적 이용 조건)와 분할 결과는 올리지 않는다.
+# 팀원이 직접 찍은 손 사진(data/mine/)만 저장소에 포함한다.
+data/*
+!data/mine/
 hands/
 *.zip
 HandInfo.csv
