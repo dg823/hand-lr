@@ -4,6 +4,7 @@
 컴퓨터비전응용(2026) 팀 프로젝트, 6조 신동현·이동건.
 
 - 기획서: https://claude.ai/artifact/W5QnA8RHiH857VxBHAYMLS
+- 기획 발표 자료: [docs/기획발표.pptx](docs/기획발표.pptx)
 - 최종 발표·즉석 촬영 데모: 2026년 12월 7일
 
 ## 왜 이 문제인가
@@ -37,6 +38,7 @@
 hand-lr/
   app.py                 # Gradio 웹앱
   scripts/prepare_data.py  # 데이터를 left/right 폴더로 정리하고 사람 단위로 분할
+  docs/                  # 발표 자료
   notebooks/             # 실험 노트북
   results/               # 학습곡선, 비교표, 혼동행렬
   models/best.pt         # 최종 가중치 (GitHub Release로 배포, 저장소에는 올리지 않음)
