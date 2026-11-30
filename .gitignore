@@ -1,0 +1,24 @@
+# 데이터 (11k Hands 이미지 632MB, 학술 목적 이용 조건 → 저장소에 올리지 않음)
+data/
+hands/
+*.zip
+HandInfo.csv
+
+# 모델 가중치
+*.pt
+*.pth
+
+# 교재 공통 함수 (git clone으로 받음)
+pythonlibs/
+
+# Python / Jupyter
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS / 에디터
+.DS_Store
+Thumbs.db
+.vscode/
