@@ -54,7 +54,8 @@ def find_hands_dir():
 def split_11k(args, out):
     info = pd.read_csv(DATA / "HandInfo.csv")
     if args.no_accessories:
-        info = info[info["accessories"] == 0]
+        # 반지·시계, 매니큐어, 특이사항이 모두 없는 사진만 (7,338장)
+        info = info[(info["accessories"] == 0) & (info["nailPolish"] == 0) & (info["irregularities"] == 0)]
     # aspectOfHand 예: "dorsal right", "palmar left"
     info["side"] = info["aspectOfHand"].str.split().str[1]
 
@@ -106,7 +107,7 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("--size", type=int, default=320, help="짧은 변 크기, 0이면 원본 크기")
     p.add_argument("--seed", type=int, default=42)
-    p.add_argument("--no-accessories", action="store_true", help="액세서리 없는 11k 사진만 사용")
+    p.add_argument("--no-accessories", action="store_true", help="액세서리·매니큐어·특이사항 없는 11k 사진만 사용")
     p.add_argument("--mine-test", nargs="+", default=["DG"],
                    help="직접 촬영 중 test로 뺄 사람 또는 사람_날짜 (예: DG, DH_20261203)")
     p.add_argument("--skip-11k", action="store_true", help="직접 촬영 사진만 정리")

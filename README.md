@@ -51,7 +51,7 @@ hand-lr/
 | 데이터 | 양 | 배경 | 역할 |
 | --- | --- | --- | --- |
 | 직접 촬영 | 100장 (2명 × 양손 × 손등·손바닥) | 집·강의실 등 여러 곳 | 50장은 학습, 50장은 데모 기준 최종 test |
-| [11k Hands](https://sites.google.com/view/11khands) | 11,076장 (190명) | 흰 배경 | 기본 학습 데이터 |
+| [11k Hands](https://sites.google.com/view/11khands) | 11,076장 (189명) | 흰 배경 | 기본 학습 데이터 |
 
 ### 직접 촬영 방법
 
@@ -67,7 +67,23 @@ hand-lr/
 
 ### 분할
 
-같은 사람의 손이 train과 test에 함께 들어가지 않게 한다. 11k는 `id`(피험자) 기준으로 70 / 15 / 15%, 직접 촬영은 찍은 날·장소 단위로 나눈다.
+같은 사람의 손이 train과 test에 함께 들어가지 않게 한다. 11k는 `id`(피험자) 기준으로 70 / 15 / 15%, 직접 촬영은 찍은 사람·날짜 단위로 나눈다.
+
+`data/`에 `Hands.zip`과 `HandInfo.csv`를 넣고 실행한다. 짧은 변을 320으로 줄여 `data/split/`에 저장한다.
+
+```
+python scripts/prepare_data.py
+python scripts/prepare_data.py --no-accessories   # 실험 6용, data/split_noacc/
+```
+
+| 묶음 | train | val | test |
+| --- | --- | --- | --- |
+| 11k (left / right) | 3,788 / 4,064 (132명) | 884 / 929 (28명) | 699 / 712 (29명) |
+| 직접 촬영 (left / right) | DH 25 / 25 | | DG 25 / 25 |
+
+결과 폴더는 `ImageFolder`로 바로 읽는다. 라벨은 left = 0, right = 1이다.
+
+> 11k 사진은 손가락이 **아래**를 향하고, 직접 찍은 사진은 **위**를 향한다. 회전(`RandomRotation`, 180도 회전)은 왼손·오른손을 바꾸지 않으므로 증강에 써도 된다. 상하 반전만 하면 거울상이 되어 라벨이 바뀐다.
 
 ## 실험
 
