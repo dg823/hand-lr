@@ -1,0 +1,5 @@
+﻿tag,model,val_acc,test_11k,test_mine,minutes,vram_gb,setting
+exp5_base,cnn,0.4886927744070601,0.4932671863926293,0.5,5.3,1.02,Momentum+Dropout+BN
+exp5_adam,cnn,0.5124103695532267,0.4946846208362863,0.5,5.8,1.31,Adam
+exp5_no_dropout,cnn,0.6607832322118037,0.6470588235294118,0.54,5.3,1.01,Dropout 제거
+exp5_no_bn,cnn,0.5124103695532267,0.5046066619418852,0.5,4.2,0.66,BN 제거

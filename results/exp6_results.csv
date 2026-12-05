@@ -1,0 +1,3 @@
+﻿tag,model,val_acc,test_11k,test_mine,minutes,vram_gb,setting
+exp6_all,vgg19bn_ft,0.994484280198566,0.997165131112686,0.78,5.0,4.47,11k 전체
+exp6_noacc,vgg19bn_ft,0.9980544747081712,0.9957264957264956,0.86,3.9,4.84,액세서리 없는 사진만

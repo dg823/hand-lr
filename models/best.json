@@ -1,0 +1,14 @@
+{
+  "model": "vgg19bn_ft",
+  "classes": [
+    "left",
+    "right"
+  ],
+  "flip": "flip_swap",
+  "use_mine_train": true,
+  "epochs": 10,
+  "transform": "Resize(256) -> CenterCrop(224) -> ToTensor -> Normalize(0.5, 0.5)",
+  "note": "net = models.vgg19_bn(); net.classifier[6] = nn.Linear(4096, 2); net.avgpool = nn.Identity()",
+  "test_11k": 0.997165131112686,
+  "test_mine": 0.94
+}

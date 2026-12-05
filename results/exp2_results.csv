@@ -1,0 +1,4 @@
+﻿tag,model,val_acc,test_11k,test_mine,minutes,vram_gb,setting,flip
+exp2_none,vgg19bn_ft,0.994484280198566,0.997165131112686,0.78,5.0,4.47,반전 없음,none
+exp2_flip,vgg19bn_ft,0.9194704908990624,0.92487597448618,0.6,5.4,4.47,RandomHorizontalFlip,flip
+exp2_flip_swap,vgg19bn_ft,0.9966905681191396,0.9978738483345144,0.8,5.4,3.99,반전 + 라벨 교환,flip_swap

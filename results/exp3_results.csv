@@ -1,0 +1,3 @@
+﻿tag,model,val_acc,test_11k,test_mine,minutes,vram_gb,setting,flip
+exp3_11k,vgg19bn_ft,0.9966905681191396,0.9978738483345144,0.8,5.4,3.99,11k만,flip_swap
+exp3_11k_mine,vgg19bn_ft,0.9988968560397132,1.0,0.84,5.5,4.84,11k + 직접 촬영 50장,
