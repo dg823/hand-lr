@@ -5,6 +5,7 @@
 
 - 기획서: https://claude.ai/artifact/W5QnA8RHiH857VxBHAYMLS
 - 기획 발표 자료: [docs/기획발표.pptx](docs/기획발표.pptx)
+- 최종 발표 자료: [docs/최종발표.pptx](docs/최종발표.pptx) (발표 5분 + 데모 2분, 발표자 노트 포함)
 - 최종 발표·즉석 촬영 데모: 2026년 12월 7일
 
 ## 왜 이 문제인가
